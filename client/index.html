@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0" />
+    <title>用户端</title>
+    <link rel="icon" href="<%= BASE_URL %>static/favicon.ico" />
+    <script>
+      // 防止页面被缓存
+      if (window.location.protocol !== 'file:') {
+        if (window.location.href.indexOf('?') === -1) {
+          window.location.href = window.location.href + '?'
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
